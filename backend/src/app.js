@@ -18,7 +18,7 @@ app.use(
     origin: [
       "http://localhost:3000",
       "http://localhost:5173",
-      "https://personal-book-manager-peach.vercel.app",
+      "https://akbookmanager.vercel.app",
     ],
     credentials: false,
   })
