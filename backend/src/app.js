@@ -6,9 +6,20 @@ import errorMiddleware from "./middleware/error.middleware.js";
 const app = express();
 
 //Middlewares
+// app.use(
+//   cors({
+//     origin: "http://localhost:3000",
+//     credentials: false,
+//   })
+// );
+
 app.use(
   cors({
-    origin: "http://localhost:3000",
+    origin: [
+      "http://localhost:3000",
+      "http://localhost:5173",
+      "https://personal-book-manager-peach.vercel.app",
+    ],
     credentials: false,
   })
 );
